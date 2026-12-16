@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO: Page title and meta description -->
+  <title>Shriram Kumar K | Software Developer &amp; Full Stack Development</title>
+  <meta name="description" content="Portfolio of Shriram Kumar K, a B.Tech Information Technology student and software developer skilled in Java, Python, React, Flutter, and REST API integration.">
+
+  <!-- Open Graph metadata (matches title and description above) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shriram Kumar K | Software Developer &amp; Full Stack Development">
+  <meta property="og:description" content="Portfolio of Shriram Kumar K, a B.Tech Information Technology student and software developer skilled in Java, Python, React, Flutter, and REST API integration.">
+
+  <!-- Twitter Card metadata (matches title and description above) -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Shriram Kumar K | Software Developer &amp; Full Stack Development">
+  <meta name="twitter:description" content="Portfolio of Shriram Kumar K, a B.Tech Information Technology student and software developer skilled in Java, Python, React, Flutter, and REST API integration.">
+
+  <!-- Inline SVG favicon with initials "SK" -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f1a'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%236f77ff' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23eef1fb' font-family='system-ui,-apple-system,sans-serif' font-weight='700' font-size='26'%3ESK%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icons (Font Awesome Free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Keyboard skip link for accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- ============ 1. NAVIGATION BAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Shriram Kumar K, back to top">SK</a>
+
+      <!-- Mobile menu toggle button (shown below 768px) -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ 2. HERO ============ -->
+    <section id="home" class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 id="hero-heading">Shriram Kumar K</h1>
+          <p class="hero-role">Software Developer / Full Stack Development</p>
+          <p class="hero-intro">
+            I build practical web and mobile applications with Java, Python, React, and Flutter,
+            with hands-on experience in REST API integration, debugging, and application testing.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="social-links" aria-label="Social and contact links">
+              <a href="https://github.com/Shriramkumar24" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/shriram-kumar-srk/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in new tab)">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              </a>
+              <a href="mailto:shriramk390@gmail.com" aria-label="Send email to shriramk390@gmail.com">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              </a>
+            </div>
+            <span class="hero-location">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i> Erode, Tamil Nadu
+            </span>
+          </div>
+        </div>
+
+        <!-- Profile photo: replace profile.jpg with a new file of the same name to update it. -->
+        <div class="hero-photo-frame">
+          <div class="hero-photo">
+            <img
+              src="profile.jpg"
+              alt="Shriram Kumar K, Software Developer"
+              class="profile-img"
+              width="400"
+              height="400"
+              fetchpriority="high"
+              onerror="this.parentElement.replaceWith(Object.assign(document.createElement('div'), {className: 'hero-photo hero-fallback', textContent: 'SK'}))"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. ABOUT ============ -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading" class="section-title reveal">About</h2>
+        <div class="about-grid">
+          <div class="about-bio reveal">
+            <p>
+              I am a B.Tech Information Technology student specializing in Full Stack Development,
+              Java and Python programming, and database management. I have practical experience developing
+              applications, integrating APIs, and working with databases.
+            </p>
+            <p>
+              I have taken part in technical hackathons, debugging events, and technical paper presentations,
+              and I enjoy building practical, user-focused web applications and technology solutions.
+            </p>
+          </div>
+
+          <ul class="facts reveal" aria-label="Candidate quick details">
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <div>
+                <span class="fact-label">Location</span>
+                <span class="fact-value">Erode, Tamil Nadu</span>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <div>
+                <span class="fact-label">Phone</span>
+                <a class="fact-value" href="tel:+919025427212">9025427212</a>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <div>
+                <span class="fact-label">Email</span>
+                <a class="fact-value" href="mailto:shriramk390@gmail.com">shriramk390@gmail.com</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. EDUCATION ============ -->
+    <section id="education" class="section section-alt" aria-labelledby="education-heading">
+      <div class="container">
+        <h2 id="education-heading" class="section-title reveal">Education</h2>
+        <article class="card education-card reveal">
+          <div>
+            <h3>B.Tech Information Technology</h3>
+            <p class="meta">Excel Engineering College, Tamil Nadu</p>
+          </div>
+          <div class="card-side">
+            <span class="date-badge">2023–2027</span>
+            <span class="date-badge badge-highlight">CGPA 8.0</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 5. TECHNICAL SKILLS ============ -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading" class="section-title reveal">Technical Skills</h2>
+        <div class="skills-grid">
+
+          <article class="card skill-card reveal">
+            <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Programming Languages</h3>
+            <div class="badges">
+              <span>Java</span><span>Python</span><span>Dart</span><span>SQL</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3><i class="fa-brands fa-html5" aria-hidden="true"></i> Frontend Technologies</h3>
+            <div class="badges">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3><i class="fa-solid fa-server" aria-hidden="true"></i> Backend and APIs</h3>
+            <div class="badges">
+              <span>REST API Integration</span><span>Java</span><span>Python</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3><i class="fa-solid fa-database" aria-hidden="true"></i> Databases</h3>
+            <div class="badges">
+              <span>MySQL</span><span>SQL</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Frameworks and Libraries</h3>
+            <div class="badges">
+              <span>React</span><span>Flutter</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Tools and Platforms</h3>
+            <div class="badges">
+              <span>Git</span><span>GitHub</span><span>VS Code</span><span>Android Studio</span><span>ChatGPT</span><span>Claude</span>
+            </div>
+          </article>
+
+          <article class="card skill-card skill-card-wide reveal">
+            <h3><i class="fa-solid fa-brain" aria-hidden="true"></i> Core Skills</h3>
+            <div class="badges">
+              <span>OOP</span><span>DSA</span><span>Problem Solving</span><span>Debugging</span><span>Application Testing</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. EXPERIENCE AND INTERNSHIP ============ -->
+    <section id="experience" class="section section-alt" aria-labelledby="experience-heading">
+      <div class="container">
+        <h2 id="experience-heading" class="section-title reveal">Experience and Internship</h2>
+
+        <!-- Timeline: duplicate the <li> block below when adding future roles -->
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <article class="card timeline-card">
+              <header class="timeline-head">
+                <div>
+                  <h3>Flutter Developer Intern</h3>
+                  <p class="timeline-company">ThinkPulse Automation <span class="sep" aria-hidden="true">·</span> Erode / Bhavani</p>
+                </div>
+                <span class="date-badge badge-highlight">18 Dec 2025 – 9 Jan 2026</span>
+              </header>
+              <ul class="bullets timeline-bullets">
+                <li>Developed and enhanced Flutter-based mobile applications using Dart, focusing on responsive UI and smooth user experience.</li>
+                <li>Integrated REST APIs to connect mobile applications with backend services and handle application data.</li>
+                <li>Performed application testing and debugging to identify and resolve functional and UI issues.</li>
+                <li>Implemented and maintained mobile application features while following project requirements and development practices.</li>
+                <li>Collaborated with team members to complete assigned development tasks and improve application functionality.</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 7. FEATURED PROJECTS ============ -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" class="section-title reveal">Featured Projects</h2>
+        <p class="section-note reveal">
+          A selection of projects I have built, with links to code and live demos where available.
+        </p>
+
+        <div class="projects-grid">
+          <!-- To add more projects, copy one of the project-card blocks below and fill in the details.
+               If you add a project thumbnail later, include width, height, and loading="lazy":
+               <img src="project-1.png" alt="Screenshot of project" width="600" height="340" loading="lazy"> -->
+          <article class="card project-card reveal">
+            <div class="project-body">
+              <h3>On-Road Vehicle Fuel Breakdown Assistance</h3>
+              <p>Developed a web application that enables users to request emergency fuel delivery, share their location, and connect with nearby fuel providers, reducing response time during fuel breakdown situations.</p>
+              <div class="badges" aria-label="Technologies used">
+                <span>[Add Technologies]</span>
+              </div>
+              <ul class="bullets">
+                <li>Emergency fuel delivery requests</li>
+                <li>Location sharing for faster response</li>
+                <li>Connects users with nearby fuel providers</li>
+              </ul>
+            </div>
+            <div class="project-links">
+              <!-- Replace href="[Add GitHub URL]" and the visible placeholder text with your repository URL -->
+              <a href="[Add GitHub URL]" class="text-link placeholder-link" data-placeholder="github" aria-label="GitHub code for On-Road Vehicle Fuel Breakdown Assistance (link to be added)">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub: <span class="placeholder-tag">[Add GitHub URL]</span></span>
+              </a>
+              <!-- Replace href="[Add Live Demo URL]" and the visible placeholder text with your live URL -->
+              <a href="[Add Live Demo URL]" class="text-link placeholder-link" data-placeholder="demo" aria-label="Live demo for On-Road Vehicle Fuel Breakdown Assistance (link to be added)">
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                <span>Live Demo: <span class="placeholder-tag">[Add Live Demo URL]</span></span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-body">
+              <h3>LinkedIn Personal Branding &amp; Growth Platform</h3>
+              <p>Designed a conversion-focused LinkedIn growth platform with profile audits, content strategy, lead generation, and personal branding services.</p>
+              <div class="badges" aria-label="Technologies used">
+                <span>[Add Technologies]</span>
+              </div>
+              <ul class="bullets">
+                <li>Profile audits</li>
+                <li>Content strategy</li>
+                <li>Lead generation</li>
+                <li>Personal branding services</li>
+              </ul>
+            </div>
+            <div class="project-links">
+              <!-- Replace href="[Add GitHub URL]" and the visible placeholder text with your repository URL -->
+              <a href="[Add GitHub URL]" class="text-link placeholder-link" data-placeholder="github" aria-label="GitHub code for LinkedIn Personal Branding &amp; Growth Platform (link to be added)">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub: <span class="placeholder-tag">[Add GitHub URL]</span></span>
+              </a>
+              <!-- Replace href="[Add Live Demo URL]" and the visible placeholder text with your live URL -->
+              <a href="[Add Live Demo URL]" class="text-link placeholder-link" data-placeholder="demo" aria-label="Live demo for LinkedIn Personal Branding &amp; Growth Platform (link to be added)">
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                <span>Live Demo: <span class="placeholder-tag">[Add Live Demo URL]</span></span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-body">
+              <h3>Food Waste Management System</h3>
+              <p>Developed a web-based platform to reduce food wastage by connecting food donors with organizations or individuals who can make use of surplus food.</p>
+              <div class="badges" aria-label="Technologies used">
+                <span>[Add Technologies]</span>
+              </div>
+              <ul class="bullets">
+                <li>Connects food donors with organizations or individuals</li>
+                <li>Redistributes surplus food to reduce wastage</li>
+              </ul>
+            </div>
+            <div class="project-links">
+              <!-- Replace href="[Add GitHub URL]" and the visible placeholder text with your repository URL -->
+              <a href="[Add GitHub URL]" class="text-link placeholder-link" data-placeholder="github" aria-label="GitHub code for Food Waste Management System (link to be added)">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub: <span class="placeholder-tag">[Add GitHub URL]</span></span>
+              </a>
+              <!-- Replace href="[Add Live Demo URL]" and the visible placeholder text with your live URL -->
+              <a href="[Add Live Demo URL]" class="text-link placeholder-link" data-placeholder="demo" aria-label="Live demo for Food Waste Management System (link to be added)">
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                <span>Live Demo: <span class="placeholder-tag">[Add Live Demo URL]</span></span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. CERTIFICATIONS AND ACHIEVEMENTS ============ -->
+    <section id="achievements" class="section section-alt" aria-labelledby="achievements-heading">
+      <div class="container">
+        <h2 id="achievements-heading" class="section-title reveal">Certifications and Achievements</h2>
+        <div class="achievements-grid">
+          <div class="card achievement reveal">
+            <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+            <p>Programming in Java (NPTEL)</p>
+          </div>
+          <div class="card achievement reveal">
+            <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+            <p>Frontend Development Certification (GUVI)</p>
+          </div>
+          <div class="card achievement reveal">
+            <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+            <p>Ethical Hacking (NPTEL)</p>
+          </div>
+          <div class="card achievement reveal">
+            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+            <p>Cyber Job Simulation (Deloitte)</p>
+          </div>
+          <div class="card achievement reveal">
+            <i class="fa-solid fa-trophy" aria-hidden="true"></i>
+            <p>Cognizant Technoverse Hackathon 2026 participant</p>
+          </div>
+          <div class="card achievement reveal">
+            <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+            <p>Blockchain paper presentation (Velalar College of Engineering and Technology)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. CONTACT ============ -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <h2 id="contact-heading" class="section-title">Contact</h2>
+          <p>
+            I am open to software developer, full stack, web developer, Python, Java, frontend, and
+            entry-level IT opportunities. Send a message using the form, or reach me directly.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <a href="mailto:shriramk390@gmail.com">shriramk390@gmail.com</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+919025427212">9025427212</a>
+            </li>
+            <li>
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              <a href="https://www.linkedin.com/in/shriram-kumar-srk/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+            </li>
+            <li>
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <a href="https://github.com/Shriramkumar24" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+            </li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="card contact-form reveal" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+            <small class="error" id="name-error" aria-live="polite"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+            <small class="error" id="email-error" aria-live="polite"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required aria-describedby="subject-error">
+            <small class="error" id="subject-error" aria-live="polite"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+            <small class="error" id="message-error" aria-live="polite"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="form-note">
+            <strong>Note:</strong> This form only validates your input in the browser. A backend or form
+            service (such as Formspree or Netlify Forms) is needed for real email delivery.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 10. FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Shriram Kumar K. Built with HTML, CSS, and JavaScript.</p>
+      <a href="#home" class="text-link">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Floating back-to-top button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
